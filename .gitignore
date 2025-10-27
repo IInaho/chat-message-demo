@@ -1,0 +1,60 @@
+# 环境变量和敏感信息
+.env
+.env.local
+.env.*.local
+*.key
+*.pem
+*.p12
+*.pfx
+
+# 依赖目录
+node_modules/
+vendor/
+
+# 构建产物
+dist/
+build/
+bin/
+*.exe
+*.dll
+*.so
+*.dylib
+
+# 测试覆盖率
+coverage/
+coverage.out
+*.test
+
+# IDE 配置
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 操作系统文件
+.DS_Store
+Thumbs.db
+
+# 日志文件
+*.log
+logs/
+
+# 临时文件
+tmp/
+temp/
+.cache/
+
+# 备份文件
+*.bak
+*.backup
+
+# Redis 数据文件
+dump.rdb
+appendonly.aof
+
+# 前端特定
+web/node_modules/
+web/dist/
+web/.vite/
+web/.turbo/
