@@ -4,16 +4,22 @@
 
 ## 📋 目录
 
-- [项目简介](#项目简介)
-- [核心功能](#核心功能)
-- [技术栈](#技术栈)
-- [系统架构](#系统架构)
-- [快速开始](#快速开始)
-- [部署教程](#部署教程)
-- [配置说明](#配置说明)
-- [API 文档](#api-文档)
-- [开发指南](#开发指南)
-- [常见问题](#常见问题)
+- [项目简介](#-项目简介)
+- [核心功能](#-核心功能)
+- [技术栈](#-技术栈)
+- [系统架构](#-系统架构)
+- [快速开始](#-快速开始)
+- [部署教程](#-部署教程)
+- [配置说明](#️-配置说明)
+- [开发指南](#-开发指南)
+- [常见问题](#-常见问题)
+
+**📚 详细文档**
+- [快速开始指南](docs/QUICKSTART.md)
+- [部署教程](docs/DEPLOYMENT.md)
+- [架构设计文档](docs/ARCHITECTURE.md)
+- [开发贡献指南](docs/CONTRIBUTING.md)
+- [故障排查手册](docs/TROUBLESHOOTING.md)
 
 ## 🎯 项目简介
 
@@ -197,7 +203,7 @@ npm run dev
 
 ## 📦 部署教程
 
-详细部署教程请参考 [DEPLOYMENT.md](DEPLOYMENT.md) 文件。
+详细部署教程请参考 [DEPLOYMENT.md](docs/DEPLOYMENT.md) 文件。
 
 ### 快速部署（Docker）
 
@@ -297,13 +303,13 @@ data: {"type":"content","content":"好"}
 data: {"type":"done","conversation_id":"uuid"}
 ```
 
-更多 API 文档请参考 [API.md](mcp/docs/api.md)
+更多 API 文档请参考 [ARCHITECTURE.md](docs/ARCHITECTURE.md)
 
 ## 🔧 开发指南
 
 ### 添加新的 MCP 工具
 
-详细开发指南请参考 [mcp/docs/contributing.md](mcp/docs/contributing.md)
+详细开发指南请参考 [CONTRIBUTING.md](docs/CONTRIBUTING.md)
 
 ### 运行测试
 
