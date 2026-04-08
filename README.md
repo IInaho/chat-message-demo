@@ -1,4 +1,4 @@
-# RAG Demo - MCP Client 智能对话系统
+# ai智能对话系统
 
 一个基于 MCP（Model Control Protocol）协议的智能对话系统，作为 LLM 与外部服务之间的中介，实现动态工具调用和知识检索增强生成（RAG）功能。
 
